@@ -15,6 +15,7 @@ Daily work, module projects and capstone from the PCGAI program.
 | Capstone | | |
 
 Progress log: [daily-log.md](daily-log.md)
+this is my git practice
 
 
 
